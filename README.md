@@ -66,7 +66,7 @@ workbench-for-lovable/
 
 | | What it is | How it starts |
 |---|---|---|
-| 🧑‍🔧 **Specialist** | Changes the point of view: designer, video director, database expert... | `/role-website-designer` |
+| 🧑‍🔧 **Specialist** | A designer, video director, database expert... Each knows where to look first, which mistake to catch and what to do next. **Five bring a tested query that finds faults in the database** | `/role-website-designer` |
 | 📚 **Skill** | How to do one kind of work: steps, the usual trap, proof to show. **57 are advanced** | Lovable chooses it, or you type `/name` |
 | ⌨️ **Command** | A complete job that joins the others | `/go-site` |
 | 🛡️ **Check** | Looks at each change on GitHub | By itself, after you copy it |

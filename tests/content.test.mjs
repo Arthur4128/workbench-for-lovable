@@ -47,3 +47,15 @@ test("versions agree", () => {
   assert.equal(read("VERSION").trim(), version);
   assert.ok(read("CHANGELOG.md").includes(`## ${version}`));
 });
+
+test("every agent says where to look, what to catch, what to return and who comes next", () => {
+  const lessons = new Set();
+  for (const name of kind("role-")) {
+    const text = read(`agents/${name}/SKILL.md`);
+    for (const part of ["Look first","Work","Answer with","Limits"]) assert.ok(text.includes(`## ${part}\n`), `${name}: ${part}`);
+    const lesson = text.split("## The mistake")[1].split("\n## ")[0];
+    assert.ok(!lessons.has(lesson), name);
+    lessons.add(lesson);
+    for (const [, next] of text.split("## Continue with")[1].split("\n## ")[0].matchAll(/`([a-z0-9-]+)`/g)) assert.ok(next !== name && names.includes(next), `${name}: ${next}`);
+  }
+});

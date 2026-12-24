@@ -21,4 +21,4 @@ description: "Use when ..."
 | Specialist | `agents/` | `role-website-designer` |
 | Command | `commands/` | `go-site` |
 
-A specialist changes the point of view and says what to look for. A command joins existing skills and specialists, and says when the job is done.
+A specialist says where to look first, how to work, which mistake to catch, what to answer and what comes next. A command joins existing skills and specialists, and says when the job is done.

@@ -82,7 +82,7 @@ To add one to Lovable, click its name and copy the address of its **folder** on 
 | [`role-search-relevance-engineer`](agents/role-search-relevance-engineer/SKILL.md) | Search quality |
 | [`role-ssr-performance-engineer`](agents/role-ssr-performance-engineer/SKILL.md) | Server rendering and web vitals |
 | [`role-react-state-architect`](agents/role-react-state-architect/SKILL.md) | State, effects and rendering |
-| [`role-typescript-contracts-expert`](agents/role-typescript-contracts-expert/SKILL.md) | Types between database, server and screen |
+| [`role-finish-inspector`](agents/role-finish-inspector/SKILL.md) | Whether what Lovable calls ready is really ready |
 | [`role-refactoring-engineer`](agents/role-refactoring-engineer/SKILL.md) | Large changes of structure |
 | [`role-integration-reliability-engineer`](agents/role-integration-reliability-engineer/SKILL.md) | Unstable outside services |
 | [`role-exploratory-test-engineer`](agents/role-exploratory-test-engineer/SKILL.md) | Finding failures nobody imagined |
@@ -211,7 +211,7 @@ To add one to Lovable, click its name and copy the address of its **folder** on 
 | [`role-security-reviewer`](agents/role-security-reviewer/SKILL.md) | Weaknesses |
 | [`role-privacy-reviewer`](agents/role-privacy-reviewer/SKILL.md) | Personal data |
 | [`role-bug-hunter`](agents/role-bug-hunter/SKILL.md) | Errors |
-| [`role-change-reviewer`](agents/role-change-reviewer/SKILL.md) | The latest changes |
+| [`role-request-writer`](agents/role-request-writer/SKILL.md) | Turning a wish into exact messages, to save credits |
 | [`role-release-checker`](agents/role-release-checker/SKILL.md) | Publishing |
 | [`role-seo-reviewer`](agents/role-seo-reviewer/SKILL.md) | Search and sharing |
 | [`role-growth-advisor`](agents/role-growth-advisor/SKILL.md) | Getting and keeping users |

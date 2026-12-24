@@ -7,7 +7,7 @@ description: "Use when the user types /go-real to replace everything that is fak
 
 The text after the command is the request. If there is none, use the current conversation.
 
-Use `remove-placeholder-data` and `find-dead-ends`.
+Use `role-finish-inspector` to list what only looks ready, then `remove-placeholder-data` and `find-dead-ends`.
 
 If a skill named here is not installed, do its job with your own judgement and say so.
 

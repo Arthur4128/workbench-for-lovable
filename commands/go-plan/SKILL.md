@@ -7,7 +7,7 @@ description: "Use when the user types /go-plan to plan without changing anything
 
 The text after the command is the request. If there is none, use the current conversation.
 
-Use `plan-before-build` and then `role-second-opinion` on the result.
+Use `plan-before-build`, then `role-second-opinion` on the result. Finish with `role-request-writer`: messages ready to send, in order.
 
 If a skill named here is not installed, do its job with your own judgement and say so.
 

@@ -7,7 +7,7 @@ export const A = "00000000-0000-0000-0000-00000000000a";
 export const B = "00000000-0000-0000-0000-00000000000b";
 
 export function example(skill, language = "sql") {
-  const text = readFileSync(new URL(`../skills/${skill}/SKILL.md`, import.meta.url), "utf8");
+  const text = readFileSync(new URL(`../${skill.startsWith("role-") ? "agents" : "skills"}/${skill}/SKILL.md`, import.meta.url), "utf8");
   return new RegExp("```" + language + "\\n([\\s\\S]*?)```").exec(text)?.[1];
 }
 export const skillsWith = (language) => readdirSync(new URL("../skills/", import.meta.url)).filter((name) => example(name, language));

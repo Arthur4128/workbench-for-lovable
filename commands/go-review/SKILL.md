@@ -7,7 +7,7 @@ description: "Use when the user types /go-review to review the latest change."
 
 The text after the command is the request. If there is none, use the current conversation.
 
-Use `review-the-last-change` with `role-change-reviewer`.
+Use `review-the-last-change` with `role-finish-inspector`.
 
 If a skill named here is not installed, do its job with your own judgement and say so.
 

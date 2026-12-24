@@ -1,6 +1,6 @@
 {
   "name": "workbench-for-lovable",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "description": "130 skills, 53 specialists, 42 commands and 6 automatic checks for Lovable",
   "type": "module",

@@ -1,0 +1,15 @@
+name: Something went wrong
+description: A wrong instruction, a broken example or an installation problem
+labels: [bug]
+body:
+  - type: input
+    id: item
+    attributes: {label: Which skill, agent, command or file?}
+    validations: {required: true}
+  - type: textarea
+    id: happened
+    attributes: {label: What did you do and what happened?, description: Do not paste passwords, keys or customer data.}
+    validations: {required: true}
+  - type: textarea
+    id: expected
+    attributes: {label: What did you expect?}

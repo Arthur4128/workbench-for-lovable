@@ -1,0 +1,11 @@
+name: Idea
+description: A new skill, agent or command
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: Which real problem does it solve?}
+    validations: {required: true}
+  - type: textarea
+    id: trap
+    attributes: {label: What do people usually get wrong?}

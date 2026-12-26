@@ -16,6 +16,8 @@
 
 Lovable builds an app quickly. The hard part comes next: the same error for the fifth time, data that everybody can read, a page that looks like all the others, credits that disappear. This workbench is about that part.
 
+**Stuck right now?** Import only [`commands/go-stuck`](commands/go-stuck), type `/go-stuck` and describe the problem. You can add the rest later.
+
 [Install](#-install) · [Start using](#-start-using) · [What's inside](#-whats-inside) · [Catalogue](CATALOGUE.md) · [Troubleshooting](TROUBLESHOOTING.md)
 
 ## 🚀 Install
@@ -136,6 +138,8 @@ npm test
 ## 🤝 Contributing
 
 Ideas, corrections and reports of failure are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+
+The most useful thing you can send is a real case: what you asked, what Lovable did, and what went wrong. If the workbench helped you, a star helps other people find it.
 
 ## 📄 License
 

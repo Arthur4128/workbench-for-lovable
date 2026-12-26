@@ -6,6 +6,8 @@
 
 O Lovable cria um app rápido. O difícil vem depois: o mesmo erro pela quinta vez, dados que qualquer um consegue ler, uma página igual a todas as outras, créditos que somem. Este pacote cuida dessa parte.
 
+**Travou agora?** Importe só [`commands/go-stuck`](../../commands/go-stuck), digite `/go-stuck` e descreva o problema. O resto pode ficar para depois.
+
 > As instruções dentro das skills estão em inglês. Você pode conversar com o Lovable em português.
 
 ## 🚀 Instalar
